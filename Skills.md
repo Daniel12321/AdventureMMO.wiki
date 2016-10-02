@@ -40,9 +40,9 @@ The level of this skill can be increased by taming any animal.
 The exp value for taming an animal can be changed in the [[Advanced Config - Taming section|Default-Configs#advancedconfigconf]].  
 
 ### Salvage:  
-Increases when destroying items by clicking with them on a gold block.  
-The higher your level is, the more items you get back. (Salvage)  
+The salvage skill gives you only gives you 1 ability, [[Salvage|Abilities#salvage]].  
+The level of this skill can be increased by using the salvage ability.
 
 ### Repair:  
-Increases when repairing items by clicking with them on an iron block, with raw materials in your hotbar.  
-The higher your level is, the more durability it goes up. (Repair)  
+The repair skill gives you only gives you 1 ability, [[Repair|Abilities#repair]].  
+The level of this skill can be increased by using the repair ability.

@@ -1,1 +1,1 @@
-Here you can find all the default configs for the plugin.
+### Here you can find all the default configs for the plugin.

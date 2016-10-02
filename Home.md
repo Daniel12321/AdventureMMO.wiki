@@ -7,4 +7,5 @@ ___
 ### Content
 
 * [[Skills|skills]]  
+* [[Abilities|Abilities]]  
 * [[Default Configs|Default-Configs]]  

@@ -16,16 +16,24 @@
 
 ### Horse Summoning  
 
-## Passive Abilities:
+## Passive Abilities:  
 
-### 
+### Mining Double Drop  
 
-### 
+### Farming Double Drop  
 
-### 
+### Excavation Double Drop  
 
-### 
+### Woodcutting Double Drop  
 
-### 
+### Roll  
 
-### 
+### Dodge  
+
+### Salvage  
+
+### Repair  
+
+### Treasure Hunt  
+
+### Water Treasure  

@@ -11,11 +11,13 @@ If you already have efficiency 5 on your pickaxe, you will get efficiency 10, of
 After the ability expired, your pickaxe will turn back to normal.  
 During this time, the pickaxe will not take any durability damage.  
 The duration of this skill goes up a bit every level.  
+To activate this skill, you must right-click and then sneak left-click with a pickaxe in your hand.  
 
 ### Tree Feller  
 This ability belongs to the [[Woodcutting Skill|Skills#woodcutting]].  
 It allowes you to cut every tree down by only breaking one block of it, for a small amount of time.  
 The duration of this skill goes up a bit every level.  
+To activate this skill, you must right-click and then sneak left-click with an axe in your hand.  
 
 ### Giga Drill Breaker  
 This ability belongs to the [[Excavation Skill|Skills#excavation]].  
@@ -24,12 +26,14 @@ If you already have efficiency 5 on your shovel, you will get efficiency 10, of 
 After the ability expired, your shovel will turn back to normal.  
 During this time, the shovel will not take any durability damage.  
 The duration of this skill goes up a bit every level.  
+To activate this skill, you must right-click and then sneak left-click with a shovel in your hand.  
 
 ### Green Terra  
 This ability belongs to the [[Farming Skill|Skills#farming]].  
 It allowes you to get more crops when harvesting them, for a small amount of time.  
 It also allowed you to change some blocks to a more green version of them.  
 The duration of this skill goes up a bit every level.  
+To activate this skill, you must right-click and then sneak left-click with a hoe in your hand.  
 
 ### Wolf Summoning  
 This ability belongs to the [[Taming Skill|Skills#taming]].  

@@ -1,5 +1,7 @@
 ## Here you can find into about all the different abilities.
 
+___
+
 ## Active Abilities
 
 ### Super Breaker  
@@ -15,6 +17,8 @@
 ### Ocelot Summoning  
 
 ### Horse Summoning  
+
+___
 
 ## Passive Abilities:  
 

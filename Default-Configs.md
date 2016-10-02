@@ -12,7 +12,6 @@ blacklist.conf:
         "minecraft:wooden_axe"=false
     }
 
-NOTE: the default values included are the values for the pixelmon mod.  
 moddedblocks.conf:
 
     "pixelmon:AmethystOre" {
@@ -63,8 +62,8 @@ moddedblocks.conf:
         exp=250
         type=mining
     }
-
 NOTE: the default values included are the values for the pixelmon mod.  
+
 moddedtools.conf:
 
     "pixelmon:AmethystAxe" {
@@ -211,6 +210,7 @@ moddedtools.conf:
     "pixelmon:WaterstoneShovel" {
         type=shovel
     }
+NOTE: the default values included are the values for the pixelmon mod.  
 
 advancedconfig.conf
 

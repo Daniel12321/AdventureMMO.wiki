@@ -1,18 +1,18 @@
-### Here you can find all the default configs for the plugin.
+## Here you can find all the default configs for the plugin.
 
-config.conf:
+### config.conf:
 
     prefix="&7[&9MMO&7]"
     "recharge_millis"=200000
 
-blacklist.conf:
+### blacklist.conf:
 
     blocked {
         "pixelmon:ThunderstoneAxe"=false
         "minecraft:wooden_axe"=false
     }
 
-moddedblocks.conf:
+### moddedblocks.conf:
 
     "pixelmon:AmethystOre" {
         exp=250
@@ -64,7 +64,7 @@ moddedblocks.conf:
     }
 NOTE: the default values included are the values for the pixelmon mod.  
 
-moddedtools.conf:
+### moddedtools.conf:
 
     "pixelmon:AmethystAxe" {
         type=axe
@@ -212,7 +212,7 @@ moddedtools.conf:
     }
 NOTE: the default values included are the values for the pixelmon mod.  
 
-advancedconfig.conf
+### advancedconfig.conf
 
     abilities {
         DODGE {

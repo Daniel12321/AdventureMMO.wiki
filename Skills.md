@@ -1,9 +1,8 @@
 ## Here you can find information about all the skills.
 
 ### Mining:  
-Increases when mining ores.  
-Gives you a chance to get double drops. (Double Drop)  
-Allowed you to get a super pickaxe for a short period of time. (Super Breaker)  
+The mining skill gives you 2 abilities, an active ability ([[Super breaker|Abilities#super-breaker]]), and a passive ability (Double Drop).
+
 
 ### Excavation:  
 Increases when digging.  

@@ -1,7 +1,9 @@
 ## Here you can find information about all the skills.
 
 ### Mining:  
-The mining skill gives you 2 abilities, an active ability ([[Super breaker|Abilities#super-breaker]]), and a passive ability (Double Drop).
+The mining skill gives you 2 abilities, an active ability ([[Super breaker|Abilities#super-breaker]]), and a passive ability (Double Drop).  
+The level of this skill can be increased by mining any time of ore.  
+Ores from mods can be added in the [[Modded Block Config - Blocks section|Default-Configs#moddedblocksconf]].  
 
 
 ### Excavation:  

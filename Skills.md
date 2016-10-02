@@ -5,7 +5,7 @@ Increases when mining ores.
 Gives you a chance to get double drops. (Double Drop)  
 Allowed you to get a super pickaxe for a short period of time. (Super Breaker)  
 
-### Excavation: :amphora:  
+### Excavation:  
 Increases when digging.  
 Gives you a chance to get double drops. (Double Drop)  
 Gives you a chance to find treasure. (Treasure Find)  

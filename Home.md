@@ -6,6 +6,5 @@ ___
 
 ### Content
 
-— [[Skills|skills]]
-— [[Default Configs|Default-Configs]]
-—
+* [[Skills|skills]]  
+* [[Default Configs|Default-Configs]]  

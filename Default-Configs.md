@@ -1,11 +1,11 @@
 ### Here you can find all the default configs for the plugin.
 
-Config.conf:
+config.conf:
 
     prefix="&7[&9MMO&7]"
     "recharge_millis"=200000
 
-Blacklist.conf:
+blacklist.conf:
 
     blocked {
         "pixelmon:ThunderstoneAxe"=false

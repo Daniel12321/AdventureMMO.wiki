@@ -212,3 +212,121 @@ moddedtools.conf:
         type=shovel
     }
 
+advancedconfig.conf
+
+    abilities {
+        DODGE {
+            beginvalue=0.0
+            increment=0.1
+        }
+        "EXCAVATION_DOUBLEDROP" {
+            beginvalue=0
+            increment=0.2
+        }
+        "FARMING_DOUBLEDROP" {
+            beginvalue=0.0
+            increment=0.2
+        }
+        "GIGA_DRILL_BREAKER" {
+            beginvalue=5.0
+            increment=0.08
+        }
+        "GREEN_TERRA" {
+            beginvalue=5.0
+            increment=0.08
+        }
+        "MINING_DOUBLEDROP" {
+            beginvalue=0.0
+            increment=0.2
+        }
+        REPAIR {
+            beginvalue=10
+            increment=0.12
+        }
+        ROLL {
+            beginvalue=0.0
+            increment=0.2
+        }
+        SALVAGE {
+            beginvalue=20.0
+            increment=0.2
+        }
+        "SUMMON_HORSE" {
+            beginvalue=2000.0
+            # SUMMON_HORSE increment must have a negative value
+            increment=-2.0
+        }
+        "SUMMON_OCELOT" {
+            beginvalue=1500.0
+            # SUMMON_OCELOT increment must have a negative value
+            increment=-2.0
+        }
+        "SUMMON_WOLF" {
+            beginvalue=1000.0
+            # SUMMON_WOLF increment must have a negative value
+            increment=-2.0
+        }
+        "SUPER_BREAKER" {
+            beginvalue=5.0
+            increment=0.08
+        }
+        "TREASURE_HUNT" {
+            beginvalue=2.0
+            increment=0.04
+        }
+        "TREE_VELLER" {
+            beginvalue=5.0
+            increment=0.08
+        }
+        "WATER_TREASURE" {
+            beginvalue=99.0
+            increment=0.2
+        }
+        "WOODCUTTING_DOUBLEDROP" {
+            beginvalue=0.0
+            increment=0.2
+        }
+    }
+    # Here you can set the EXP you gain for each half-heart of fall damage
+    acrobatics=4
+    # Here you can set the EXP each block gives
+    blocks {
+        "BROWN_MUSHROOM"=35
+        "BROWN_MUSHROOM_BLOCK"=15
+        CACTUS=50
+        CARROTS=50
+        CLAY=40
+        "COAL_ORE"=30
+        "DIAMOND_ORE"=500
+        DIRT=15
+        "EMERALD_ORE"=550
+        "GOLD_ORE"=250
+        GRASS=30
+        GRAVEL=20
+        "IRON_ORE"=150
+        "LAPIS_ORE"=50
+        LEAVES=15
+        LOG=50
+        "MELON_BLOCK"=75
+        "MOSSY_COBBLESTONE"=30
+        MYCELIUM=40
+        "NETHER_WART"=50
+        OBSIDIAN=600
+        POTATOES=50
+        PUMPKIN=75
+        "QUARTZ_ORE"=30
+        "REDSTONE_ORE"=50
+        "RED_MUSHROOM"=35
+        "RED_MUSHROOM_BLOCK"=15
+        REEDS=50
+        SAND=15
+        "SOUL_SAND"=40
+        WATERLILY=35
+        WHEAT=50
+    }
+    # Here you can set the EXP you gain for fishin one fish
+    fishing=450
+    # Here you can set the EXP you gain for taming one animal
+    taming=750
+
+

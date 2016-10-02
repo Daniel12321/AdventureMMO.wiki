@@ -12,7 +12,7 @@ blacklist.conf:
         "minecraft:wooden_axe"=false
     }
 
-NOTE: the default values included are the values for the pixelmon mod.
+NOTE: the default values included are the values for the pixelmon mod.  
 moddedblocks.conf:
 
     "pixelmon:AmethystOre" {

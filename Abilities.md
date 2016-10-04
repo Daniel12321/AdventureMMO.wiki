@@ -69,37 +69,37 @@ ___
 This ability belongs to the [[Mining Skill|Skills#mining]].  
 The starting value and increment per level can be changed in the [[Advanced Config - Abilities Section|Default-Configs#advancedconfigconf]].  
 It allowes you to get double the drops when mining ores.  
-The change of this happening becomes bigger with every mining level.  
+The chance of this happening becomes bigger with every mining level.  
 
 ### Farming Double Drop  
 This ability belongs to the [[Farming Skill|Skills#farming]].  
 The starting value and increment per level can be changed in the [[Advanced Config - Abilities Section|Default-Configs#advancedconfigconf]].  
 It allowes you to get double the drops when harvesting crops.  
-The change of this happening becomes bigger with every farming level.  
+The chance of this happening becomes bigger with every farming level.  
 
 ### Excavation Double Drop  
 This ability belongs to the [[Excavation Skill|Skills#excavation]].  
 The starting value and increment per level can be changed in the [[Advanced Config - Abilities Section|Default-Configs#advancedconfigconf]].  
 It allowes you to get double the drops when digging.  
-The change of this happening becomes bigger with every excavation mining level.  
+The chance of this happening becomes bigger with every excavation mining level.  
 
 ### Woodcutting Double Drop  
 This ability belongs to the [[Woodcutting Skill|Skills#woodcutting]].  
 The starting value and increment per level can be changed in the [[Advanced Config - Abilities Section|Default-Configs#advancedconfigconf]].  
 It allowes you to get double the drops when cutting down trees.  
-The change of this happening becomes bigger with every woodcutting mining level.  
+The chance of this happening becomes bigger with every woodcutting mining level.  
 
 ### Roll  
 This ability belongs to the [[Acrobatics Skill|Skills#acrobatics]].  
 The starting value and increment per level can be changed in the [[Advanced Config - Abilities Section|Default-Configs#advancedconfigconf]].  
 It allowes you to ignore fall damage.  
-The change of this happening becomes bigger with every acrobatics level.  
+The chance of this happening becomes bigger with every acrobatics level.  
 
 ### Dodge  
 This ability belongs to the [[Acrobatics Skill|Skills#acrobatics]].  
 The starting value and increment per level can be changed in the [[Advanced Config - Abilities Section|Default-Configs#advancedconfigconf]].  
 It allowes you to ignore any kind of damage.  
-The change of this happening becomes bigger with every acrobatics level.  
+The chance of this happening becomes bigger with every acrobatics level.  
 
 ### Salvage  
 This ability belongs to the [[Salvage Skill|Skills#salvage]].  

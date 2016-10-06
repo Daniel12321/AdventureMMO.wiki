@@ -118,9 +118,9 @@ This ability belongs to the [[Excavation Skill|Skills#excavation]].
 The starting value and increment per level can be changed in the [[Advanced Config - Abilities Section|Default-Configs#advancedconfigconf]].  
 It allowes you to find treasures when digging.  
 The chance of finding something increase a bit with each excavation level.  
-You can find better treasures with each excavation level.
-A list of treasures will be added soon.  
-These treasures are different than the Water Treasure treasures.  
+You can find better treasures with each excavation level.  
+
+![](http://image.prntscr.com/image/5338429de9c94c04af820f00891ff14d.png)
 
 ### Water Treasure  
 This ability belongs to the [[Fishing Skill|Skills#fishing]].  
@@ -128,5 +128,5 @@ The starting value and increment per level can be changed in the [[Advanced Conf
 It allowes you to find treasures when fishing.  
 The chance of finding something increase a bit with each fishing level.  
 You can find better treasures with each fishing level.  
-A list of treasures will be added soon.  
-These treasures are different than the Treasure Hunt treasures.  
+
+![](http://image.prntscr.com/image/d3ec0ca326604b2c9495cf55ae891629.png)

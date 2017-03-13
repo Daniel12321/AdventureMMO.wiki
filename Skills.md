@@ -33,16 +33,3 @@ The exp values for all crops can be changed in the [[Advanced Config - Blocks se
 The acrobatics skill gives you 2 passive abilities, [[Roll|Abilities#roll]] and [[Dodge|Abilities#dodge]].  
 The level of this skill can be increased by taking fall damange.  
 The exp value for one half heart of damage can be changed in the [[Advanced Config - Acrobatics section|Default-Configs#advancedconfigconf]].  
-
-### Taming:  
-The taming skill gives you 3 active abilities, [[Wolf Summoning|Abilities#wolf-summoning]], [[Ocelot Summoning|Abilities#ocelot-summoning]] and [[Horse Summoning|Abilities#horse-summoning]].  
-The level of this skill can be increased by taming any animal.  
-The exp value for taming an animal can be changed in the [[Advanced Config - Taming section|Default-Configs#advancedconfigconf]].  
-
-### Salvage:  
-The salvage skill gives you only gives you 1 ability, [[Salvage|Abilities#salvage]].  
-The level of this skill can be increased by using the salvage ability.
-
-### Repair:  
-The repair skill gives you only gives you 1 ability, [[Repair|Abilities#repair]].  
-The level of this skill can be increased by using the repair ability.

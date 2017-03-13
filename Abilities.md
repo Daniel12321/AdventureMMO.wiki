@@ -39,55 +39,15 @@ It also allowed you to change some blocks to a more green version of them.
 The duration of this skill goes up a bit every farming level.  
 To activate this skill, you must right-click and then sneak left-click with a hoe in your hand.  
 
-### Wolf Summoning  
-This ability belongs to the [[Taming Skill|Skills#taming]].  
-The starting value and increment per level can be changed in the [[Advanced Config - Abilities Section|Default-Configs#advancedconfigconf]].  
-This ability allowed you to spawn a wolf.  
-To use this ability you must be level 30 in taming.  
-To activate this skill, you must sneak right-click and then sneak left-click with 10 or more bones in your hand.  
-
-### Ocelot Summoning  
-This ability belongs to the [[Taming Skill|Skills#taming]].  
-The starting value and increment per level can be changed in the [[Advanced Config - Abilities Section|Default-Configs#advancedconfigconf]].  
-This ability allowed you to spawn an ocelot.  
-To use this ability you must be level 50 in taming.  
-To activate this skill, you must sneak right-click and then sneak left-click with 10 or more fish in your hand.  
-
-
-### Horse Summoning  
-This ability belongs to the [[Taming Skill|Skills#taming]].  
-The starting value and increment per level can be changed in the [[Advanced Config - Abilities Section|Default-Configs#advancedconfigconf]].  
-This ability allowed you to spawn a horse.  
-To use this ability you must be level 100 in taming.  
-To activate this skill, you must sneak right-click and then sneak left-click with 10 or more apples in your hand.  
-
 ___
 
 ## Passive Abilities:  
 
-### Mining Double Drop  
+### Double Drop  
 This ability belongs to the [[Mining Skill|Skills#mining]].  
 The starting value and increment per level can be changed in the [[Advanced Config - Abilities Section|Default-Configs#advancedconfigconf]].  
 It allowes you to get double the drops when mining ores.  
 The chance of this happening becomes bigger with every mining level.  
-
-### Farming Double Drop  
-This ability belongs to the [[Farming Skill|Skills#farming]].  
-The starting value and increment per level can be changed in the [[Advanced Config - Abilities Section|Default-Configs#advancedconfigconf]].  
-It allowes you to get double the drops when harvesting crops.  
-The chance of this happening becomes bigger with every farming level.  
-
-### Excavation Double Drop  
-This ability belongs to the [[Excavation Skill|Skills#excavation]].  
-The starting value and increment per level can be changed in the [[Advanced Config - Abilities Section|Default-Configs#advancedconfigconf]].  
-It allowes you to get double the drops when digging.  
-The chance of this happening becomes bigger with every excavation mining level.  
-
-### Woodcutting Double Drop  
-This ability belongs to the [[Woodcutting Skill|Skills#woodcutting]].  
-The starting value and increment per level can be changed in the [[Advanced Config - Abilities Section|Default-Configs#advancedconfigconf]].  
-It allowes you to get double the drops when cutting down trees.  
-The chance of this happening becomes bigger with every woodcutting mining level.  
 
 ### Roll  
 This ability belongs to the [[Acrobatics Skill|Skills#acrobatics]].  

@@ -1,6 +1,6 @@
-## Here you can find all the default configs for the plugin.
+## Here you can find all the default configs for the plugin.  
 
-### config.conf:
+### config.conf:  
 
     # Here you can change the style of all the messages ingame.
     messages {

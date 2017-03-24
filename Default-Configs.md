@@ -2,581 +2,581 @@
 
 ### config.conf:
 
-# Here you can change the style of all the messages ingame.
-messages {
-    # Period of time between showing less important messages.
-    "seconds_between_messages"=5
+    # Here you can change the style of all the messages ingame.
+    messages {
+        # Period of time between showing less important messages.
+        "seconds_between_messages"=5
 
-    # The prefix that all messages start with. Can be disabled by doing prefix=""
-    prefix="&8[&9MMO&8]"
+        # The prefix that all messages start with. Can be disabled by doing prefix=""
+        prefix="&8[&9MMO&8]"
 
-    # The message shown when a player levels up.
-    levelup="&6Your %skill% level went up to level %level%!"
+        # The message shown when a player levels up.
+        levelup="&6Your %skill% level went up to level %level%!"
 
-    # The message shown when a player dodges damage (Acrobatics ability).
-    dodge="&a*You dodged to avoid taking damage!*"
+        # The message shown when a player dodges damage (Acrobatics ability).
+        dodge="&a*You dodged to avoid taking damage!*"
 
-    # The message shown when a player rolls to avoid damage (Acrobatics ability).
-    roll="&a*You rolled to avoid taking damage!*"
+        # The message shown when a player rolls to avoid damage (Acrobatics ability).
+        roll="&a*You rolled to avoid taking damage!*"
 
-    # The message shown when a player disarms an enemy (Unarmed ability).
-    disarm="&a*You disarmed an enemy!*"
+        # The message shown when a player disarms an enemy (Unarmed ability).
+        disarm="&a*You disarmed an enemy!*"
 
-    # The message shown when a player can't use an ability yet.
-    "ability_recharge"="&c*Ability is recharging (%seconds%s)*"
+        # The message shown when a player can't use an ability yet.
+        "ability_recharge"="&c*Ability is recharging (%seconds%s)*"
 
-    # The message shown when a player activates an ability.
-    "ability_activate"="&aYou activated %ability%!"
+        # The message shown when a player activates an ability.
+        "ability_activate"="&aYou activated %ability%!"
 
-    # The message shown when an ability ends.
-    "ability_end"="&c%ability% is no longer active!"
-}
-# Here you can enable economy integration. This requires the use of an economy plugin.
-# The amount of money a player gets is calculated like this: 'level * increment_money + base_money'.
-economy {
-    enabled=false
-    "base_money"=100
-    "increment_money"=10
-}
-# Here you can disable entire skills. You can also disable a skills short command, like "/mining".
-skills {
-    mining {
-        enabled=true
-        "short_command"=true
+        # The message shown when an ability ends.
+        "ability_end"="&c%ability% is no longer active!"
     }
-    woodcutting {
-        enabled=true
-        "short_command"=true
+    # Here you can enable economy integration. This requires the use of an economy plugin.
+    # The amount of money a player gets is calculated like this: 'level * increment_money + base_money'.
+    economy {
+        enabled=false
+        "base_money"=100
+        "increment_money"=10
     }
-    excavation {
-        enabled=true
-        "short_command"=true
+    # Here you can disable entire skills. You can also disable a skills short command, like "/mining".
+    skills {
+        mining {
+            enabled=true
+            "short_command"=true
+        }
+        woodcutting {
+            enabled=true
+            "short_command"=true
+        }
+        excavation {
+            enabled=true
+            "short_command"=true
+        }
+        fishing {
+            enabled=true
+            "short_command"=true
+            "fish_exp"=250
+        }
+        farming {
+            enabled=true
+            "short_command"=true
+        }
+        acrobatics {
+            enabled=true
+            "short_command"=true
+            "exp_multiplier"=10.0
+        }
+        swords {
+            enabled=true
+            "short_command"=true
+            "kill_exp"=150
+            "damage_exp"=15
+        }
+        axes {
+            enabled=true
+            "short_command"=true
+            "kill_exp"=200
+            "damage_exp"=20
+        }
+        unarmed {
+            enabled=true
+            "short_command"=true
+            "kill_exp"=200
+            "damage_exp"=15
+        }
+        archery {
+            enabled=true
+            "short_command"=true
+            "kill_exp"=175
+            "damage_exp"=35
+        }
     }
-    fishing {
-        enabled=true
-        "short_command"=true
-        "fish_exp"=250
-    }
-    farming {
-        enabled=true
-        "short_command"=true
-    }
-    acrobatics {
-        enabled=true
-        "short_command"=true
-        "exp_multiplier"=10.0
-    }
-    swords {
-        enabled=true
-        "short_command"=true
-        "kill_exp"=150
-        "damage_exp"=15
-    }
-    axes {
-        enabled=true
-        "short_command"=true
-        "kill_exp"=200
-        "damage_exp"=20
-    }
-    unarmed {
-        enabled=true
-        "short_command"=true
-        "kill_exp"=200
-        "damage_exp"=15
-    }
-    archery {
-        enabled=true
-        "short_command"=true
-        "kill_exp"=175
-        "damage_exp"=35
-    }
-}
-# The value of an ability means either the duration or the chance of it.
-abilities {
-    madminer {
-        "initial_value"=5.0
-        "level_increment"=0.08
-        "value_cap"=60.0
-        "recharge_seconds"=300
-    }
-    gigadrill {
-        "initial_value"=5.0
-        "level_increment"=0.08
-        "value_cap"=60.0
-        "recharge_seconds"=300
-    }
-    treeveller {
-        "initial_value"=5.0
-        "level_increment"=0.08
-        "value_cap"=60.0
-        "recharge_seconds"=300
-    }
-    fishfrenzy {
-        "initial_value"=10.0
-        "level_increment"=0.16
-        "value_cap"=120.0
-        "recharge_seconds"=300
-    }
-    greenthumbs {
-        "initial_value"=5.0
-        "level_increment"=0.08
-        "value_cap"=60.0
-        "recharge_seconds"=300
-    }
-    bloodshed {
-        "initial_value"=5.0
-        "level_increment"=0.08
-        "value_cap"=60.0
-        "recharge_seconds"=300
-    }
-    slaughter {
-        "initial_value"=5.0
-        "level_increment"=0.08
-        "value_cap"=60.0
-        "recharge_seconds"=300
-    }
-    saitamapunch {
-        "initial_value"=5.0
-        "level_increment"=0.08
-        "value_cap"=60.0
-        "recharge_seconds"=300
-    }
-    roll {
-        "initial_value"=0.0
-        "level_increment"=0.2
-        "value_cap"=60.0
-    }
-    dodge {
-        "initial_value"=0.0
-        "level_increment"=0.1
-        "value_cap"=30.0
-    }
-    disarm {
-        "initial_value"=0.0
-        "level_increment"=0.05
-        "value_cap"=30.0
-    }
-    decapitate {
-        "initial_value"=0.0
-        "level_increment"=0.1
-        "value_cap"=60.0
-    }
-    arrowrain {
-        "initial_value"=0.0
-        "level_increment"=0.1
-        "value_cap"=60.0
-    }
-    doubledrop {
-        "initial_value"=0.0
-        "level_increment"=0.1
-        "value_cap"=80.0
-    }
-    treasurehunt {
-        "initial_value"=1.0
-        "level_increment"=0.08
-        "value_cap"=50.0
+    # The value of an ability means either the duration or the chance of it.
+    abilities {
+        madminer {
+            "initial_value"=5.0
+            "level_increment"=0.08
+            "value_cap"=60.0
+            "recharge_seconds"=300
+        }
+        gigadrill {
+            "initial_value"=5.0
+            "level_increment"=0.08
+            "value_cap"=60.0
+            "recharge_seconds"=300
+        }
+        treeveller {
+            "initial_value"=5.0
+            "level_increment"=0.08
+            "value_cap"=60.0
+            "recharge_seconds"=300
+        }
+        fishfrenzy {
+            "initial_value"=10.0
+            "level_increment"=0.16
+            "value_cap"=120.0
+            "recharge_seconds"=300
+        }
+        greenthumbs {
+            "initial_value"=5.0
+            "level_increment"=0.08
+            "value_cap"=60.0
+            "recharge_seconds"=300
+        }
+        bloodshed {
+            "initial_value"=5.0
+            "level_increment"=0.08
+            "value_cap"=60.0
+            "recharge_seconds"=300
+        }
+        slaughter {
+            "initial_value"=5.0
+            "level_increment"=0.08
+            "value_cap"=60.0
+            "recharge_seconds"=300
+        }
+        saitamapunch {
+            "initial_value"=5.0
+            "level_increment"=0.08
+            "value_cap"=60.0
+            "recharge_seconds"=300
+        }
+        roll {
+            "initial_value"=0.0
+            "level_increment"=0.2
+            "value_cap"=60.0
+        }
+        dodge {
+            "initial_value"=0.0
+            "level_increment"=0.1
+            "value_cap"=30.0
+        }
+        disarm {
+            "initial_value"=0.0
+            "level_increment"=0.05
+            "value_cap"=30.0
+        }
+        decapitate {
+            "initial_value"=0.0
+            "level_increment"=0.1
+            "value_cap"=60.0
+        }
+        arrowrain {
+            "initial_value"=0.0
+            "level_increment"=0.1
+            "value_cap"=60.0
+        }
+        doubledrop {
+            "initial_value"=0.0
+            "level_increment"=0.1
+            "value_cap"=80.0
+        }
+        treasurehunt {
+            "initial_value"=1.0
+            "level_increment"=0.08
+            "value_cap"=50.0
 
-        loot {
-            "minecraft:gunpowder" {
-                lvl=20
-                chance=30.0
+            loot {
+                "minecraft:gunpowder" {
+                    lvl=20
+                    chance=30.0
+                }
+                "minecraft:flint" {
+                    lvl=25
+                    chance=25.0
+                }
+                "minecraft:bone" {
+                    lvl=35
+                    chance=20.0
+                }
+                "minecraft:gold_nugget" {
+                    lvl=50
+                    chance=15.0
+                }
+                "minecraft:spider_eye" {
+                    lvl=55
+                    chance=10.0
+                }
+                "minecraft:slime_ball" {
+                    lvl=60
+                    chance=8.75
+                }
+                "minecraft:dye" {
+                    lvl=80
+                    chance=7.5
+                    "min_damage"=3
+                    "max_damage"=3
+                }
+                "minecraft:diamond" {
+                    lvl=100
+                    chance=5.0
+                }
+                "minecraft:emerald" {
+                    lvl=150
+                    chance=4.0
+                }
+                "minecraft:cake" {
+                    lvl=200
+                    chance=2.0
+                }
+                "minecraft:nether_star" {
+                    lvl=300
+                    chance=0.5
+                }
+                "minecraft:dragon_egg" {
+                    lvl=400
+                    chance=0.5
+                }
             }
-            "minecraft:flint" {
-                lvl=25
-                chance=25.0
-            }
-            "minecraft:bone" {
-                lvl=35
-                chance=20.0
-            }
-            "minecraft:gold_nugget" {
-                lvl=50
-                chance=15.0
-            }
-            "minecraft:spider_eye" {
-                lvl=55
-                chance=10.0
-            }
-            "minecraft:slime_ball" {
-                lvl=60
-                chance=8.75
-            }
-            "minecraft:dye" {
-                lvl=80
-                chance=7.5
-                "min_damage"=3
-                "max_damage"=3
-            }
-            "minecraft:diamond" {
-                lvl=100
-                chance=5.0
-            }
-            "minecraft:emerald" {
-                lvl=150
-                chance=4.0
-            }
-            "minecraft:cake" {
-                lvl=200
-                chance=2.0
-            }
-            "minecraft:nether_star" {
-                lvl=300
-                chance=0.5
-            }
-            "minecraft:dragon_egg" {
-                lvl=400
-                chance=0.5
+        }
+        watertreasure {
+            "initial_value"=6.0
+            "level_increment"=0.1
+            "value_cap"=50.0
+
+            # If true, the default minecraft fishing loot will be disabled.
+            "replace_default_loot"=true
+            loot {
+                "minecraft:leather_helmet" {
+                    lvl=10
+                    chance=2.5
+                    enchanted=true
+                    "max_damage"=56
+                }
+                "minecraft:leather_chestplate" {
+                    lvl=10
+                    chance=2.5
+                    enchanted=true
+                    "max_damage"=81
+                }
+                "minecraft:leather_leggings" {
+                    lvl=10
+                    chance=2.5
+                    enchanted=true
+                    "max_damage"=76
+                }
+                "minecraft:leather_boots" {
+                    lvl=10
+                    chance=2.5
+                    enchanted=true
+                    "max_damage"=66
+                }
+                "minecraft:wooden_sword" {
+                    lvl=10
+                    chance=2.5
+                    enchanted=true
+                    "max_damage"=60
+                }
+                "minecraft:wooden_pickaxe" {
+                    lvl=10
+                    chance=2.5
+                    enchanted=true
+                    "max_damage"=60
+                }
+                "minecraft:wooden_shovel" {
+                    lvl=10
+                    chance=2.5
+                    enchanted=true
+                    "max_damage"=60
+                }
+                "minecraft:wooden_axe" {
+                    lvl=10
+                    chance=2.5
+                    enchanted=true
+                    "max_damage"=60
+                }
+                "minecraft:wooden_hoe" {
+                    lvl=10
+                    chance=2.5
+                    enchanted=true
+                    "max_damage"=60
+                }
+                "minecraft:name_tag" {
+                    lvl=20
+                    chance=30.0
+                }
+                "minecraft:sponge" {
+                    lvl=30
+                    chance=25.0
+                    "max_amount"=5
+                    "max_damage"=1
+                }
+                "minecraft:iron_ingot" {
+                    lvl=40
+                    chance=15.0
+                    "max_amount"=10
+                }
+                "minecraft:gold_ingot" {
+                    lvl=50
+                    chance=15.0
+                    "max_amount"=10
+                }
+                "minecraft:blaze_rod" {
+                    lvl=60
+                    chance=10.0
+                    "max_amount"=8
+                }
+                "minecraft:ender_pearl" {
+                    lvl=70
+                    chance=10.0
+                    "max_amount"=5
+                }
+                "minecraft:fishing_rod" {
+                    lvl=75
+                    chance=2.0
+                    enchanted=true
+                    "max_damage"=65
+                }
+                "minecraft:skull" {
+                    lvl=80
+                    chance=5.0
+                    "max_damage"=5
+                }
+                "minecraft:diamond" {
+                    lvl=90
+                    chance=5.0
+                    "max_amount"=5
+                }
+                "minecraft:emerald" {
+                    lvl=100
+                    chance=5.0
+                    "max_amount"=5
+                }
+                "minecraft:chainmail_helmet" {
+                    lvl=100
+                    chance=2.0
+                    enchanted=true
+                    "max_damage"=166
+                }
+                "minecraft:chainmail_chestplate" {
+                    lvl=100
+                    chance=2.0
+                    enchanted=true
+                    "max_damage"=241
+                }
+                "minecraft:chainmail_leggings" {
+                    lvl=100
+                    chance=2.0
+                    enchanted=true
+                    "max_damage"=226
+                }
+                "minecraft:chainmail_boots" {
+                    lvl=100
+                    chance=2.0
+                    enchanted=true
+                    "max_damage"=196
+                }
+                "minecraft:stone_sword" {
+                    lvl=100
+                    chance=2.0
+                    enchanted=true
+                    "max_damage"=132
+                }
+                "minecraft:stone_pickaxe" {
+                    lvl=100
+                    chance=2.0
+                    enchanted=true
+                    "max_damage"=132
+                }
+                "minecraft:stone_shovel" {
+                    lvl=100
+                    chance=2.0
+                    enchanted=true
+                    "max_damage"=132
+                }
+                "minecraft:stone_axe" {
+                    lvl=100
+                    chance=2.0
+                    enchanted=true
+                    "max_damage"=132
+                }
+                "minecraft:stone_hoe" {
+                    lvl=100
+                    chance=2.0
+                    enchanted=true
+                    "max_damage"=132
+                }
+                "minecraft:ghast_tear" {
+                    lvl=120
+                    chance=2.0
+                    "max_amount"=3
+                }
+                "minecraft:bow" {
+                    lvl=150
+                    chance=2.0
+                    enchanted=true
+                    "max_damage"=385
+                }
+                "minecraft:golden_helmet" {
+                    lvl=200
+                    chance=1.5
+                    enchanted=true
+                    "max_damage"=78
+                }
+                "minecraft:golden_chestplate" {
+                    lvl=200
+                    chance=1.5
+                    enchanted=true
+                    "max_damage"=113
+                }
+                "minecraft:golden_leggings" {
+                    lvl=200
+                    chance=1.5
+                    enchanted=true
+                    "max_damage"=106
+                }
+                "minecraft:golden_boots" {
+                    lvl=200
+                    chance=1.5
+                    enchanted=true
+                    "max_damage"=92
+                }
+                "minecraft:golden_sword" {
+                    lvl=200
+                    chance=1.5
+                    enchanted=true
+                    "max_damage"=33
+                }
+                "minecraft:golden_pickaxe" {
+                    lvl=200
+                    chance=1.5
+                    enchanted=true
+                    "max_damage"=33
+                }
+                "minecraft:golden_shovel" {
+                    lvl=200
+                    chance=1.5
+                    enchanted=true
+                    "max_damage"=33
+                }
+                "minecraft:golden_axe" {
+                    lvl=200
+                    chance=1.5
+                    enchanted=true
+                    "max_damage"=33
+                }
+                "minecraft:golden_hoe" {
+                    lvl=200
+                    chance=1.5
+                    enchanted=true
+                    "max_damage"=33
+                }
+                "minecraft:nether_star" {
+                    lvl=200
+                    chance=1.0
+                }
+                "minecraft:dragon_egg" {
+                    lvl=300
+                    chance=0.75
+                }
+                "minecraft:iron_helmet" {
+                    lvl=300
+                    chance=1.0
+                    enchanted=true
+                    "max_damage"=166
+                }
+                "minecraft:iron_chestplate" {
+                    lvl=300
+                    chance=1.0
+                    enchanted=true
+                    "max_damage"=241
+                }
+                "minecraft:iron_leggings" {
+                    lvl=300
+                    chance=1.0
+                    enchanted=true
+                    "max_damage"=226
+                }
+                "minecraft:iron_boots" {
+                    lvl=300
+                    chance=1.0
+                    enchanted=true
+                    "max_damage"=196
+                }
+                "minecraft:iron_sword" {
+                    lvl=300
+                    chance=1.0
+                    enchanted=true
+                    "max_damage"=251
+                }
+                "minecraft:iron_pickaxe" {
+                    lvl=300
+                    chance=1.0
+                    enchanted=true
+                    "max_damage"=251
+                }
+                "minecraft:iron_shovel" {
+                    lvl=300
+                    chance=1.0
+                    enchanted=true
+                    "max_damage"=251
+                }
+                "minecraft:iron_axe" {
+                    lvl=300
+                    chance=1.0
+                    enchanted=true
+                    "max_damage"=251
+                }
+                "minecraft:iron_hoe" {
+                    lvl=300
+                    chance=1.0
+                    enchanted=true
+                    "max_damage"=251
+                }
+                "minecraft:diamond_helmet" {
+                    lvl=400
+                    chance=0.5
+                    enchanted=true
+                    "max_damage"=364
+                }
+                "minecraft:diamond_chestplate" {
+                    lvl=400
+                    chance=0.5
+                    enchanted=true
+                    "max_damage"=529
+                }
+                "minecraft:diamond_leggings" {
+                    lvl=400
+                    chance=0.5
+                    enchanted=true
+                    "max_damage"=496
+                }
+                "minecraft:diamond_boots" {
+                    lvl=400
+                    chance=0.5
+                    enchanted=true
+                    "max_damage"=430
+                }
+                "minecraft:diamond_sword" {
+                    lvl=400
+                    chance=0.5
+                    enchanted=true
+                    "max_damage"=1562
+                }
+                "minecraft:diamond_pickaxe" {
+                    lvl=400
+                    chance=0.5
+                    enchanted=true
+                    "max_damage"=1562
+                }
+                "minecraft:diamond_shovel" {
+                    lvl=400
+                    chance=0.5
+                    enchanted=true
+                    "max_damage"=1562
+                }
+                "minecraft:diamond_axe" {
+                    lvl=400
+                    chance=0.5
+                    enchanted=true
+                    "max_damage"=1562
+                }
+                "minecraft:diamond_hoe" {
+                    lvl=400
+                    chance=0.5
+                    enchanted=true
+                    "max_damage"=1562
+                }
             }
         }
     }
-    watertreasure {
-        "initial_value"=6.0
-        "level_increment"=0.1
-        "value_cap"=50.0
-
-        # If true, the default minecraft fishing loot will be disabled.
-        "replace_default_loot"=true
-        loot {
-            "minecraft:leather_helmet" {
-                lvl=10
-                chance=2.5
-                enchanted=true
-                "max_damage"=56
-            }
-            "minecraft:leather_chestplate" {
-                lvl=10
-                chance=2.5
-                enchanted=true
-                "max_damage"=81
-            }
-            "minecraft:leather_leggings" {
-                lvl=10
-                chance=2.5
-                enchanted=true
-                "max_damage"=76
-            }
-            "minecraft:leather_boots" {
-                lvl=10
-                chance=2.5
-                enchanted=true
-                "max_damage"=66
-            }
-            "minecraft:wooden_sword" {
-                lvl=10
-                chance=2.5
-                enchanted=true
-                "max_damage"=60
-            }
-            "minecraft:wooden_pickaxe" {
-                lvl=10
-                chance=2.5
-                enchanted=true
-                "max_damage"=60
-            }
-            "minecraft:wooden_shovel" {
-                lvl=10
-                chance=2.5
-                enchanted=true
-                "max_damage"=60
-            }
-            "minecraft:wooden_axe" {
-                lvl=10
-                chance=2.5
-                enchanted=true
-                "max_damage"=60
-            }
-            "minecraft:wooden_hoe" {
-                lvl=10
-                chance=2.5
-                enchanted=true
-                "max_damage"=60
-            }
-            "minecraft:name_tag" {
-                lvl=20
-                chance=30.0
-            }
-            "minecraft:sponge" {
-                lvl=30
-                chance=25.0
-                "max_amount"=5
-                "max_damage"=1
-            }
-            "minecraft:iron_ingot" {
-                lvl=40
-                chance=15.0
-                "max_amount"=10
-            }
-            "minecraft:gold_ingot" {
-                lvl=50
-                chance=15.0
-                "max_amount"=10
-            }
-            "minecraft:blaze_rod" {
-                lvl=60
-                chance=10.0
-                "max_amount"=8
-            }
-            "minecraft:ender_pearl" {
-                lvl=70
-                chance=10.0
-                "max_amount"=5
-            }
-            "minecraft:fishing_rod" {
-                lvl=75
-                chance=2.0
-                enchanted=true
-                "max_damage"=65
-            }
-            "minecraft:skull" {
-                lvl=80
-                chance=5.0
-                "max_damage"=5
-            }
-            "minecraft:diamond" {
-                lvl=90
-                chance=5.0
-                "max_amount"=5
-            }
-            "minecraft:emerald" {
-                lvl=100
-                chance=5.0
-                "max_amount"=5
-            }
-            "minecraft:chainmail_helmet" {
-                lvl=100
-                chance=2.0
-                enchanted=true
-                "max_damage"=166
-            }
-            "minecraft:chainmail_chestplate" {
-                lvl=100
-                chance=2.0
-                enchanted=true
-                "max_damage"=241
-            }
-            "minecraft:chainmail_leggings" {
-                lvl=100
-                chance=2.0
-                enchanted=true
-                "max_damage"=226
-            }
-            "minecraft:chainmail_boots" {
-                lvl=100
-                chance=2.0
-                enchanted=true
-                "max_damage"=196
-            }
-            "minecraft:stone_sword" {
-                lvl=100
-                chance=2.0
-                enchanted=true
-                "max_damage"=132
-            }
-            "minecraft:stone_pickaxe" {
-                lvl=100
-                chance=2.0
-                enchanted=true
-                "max_damage"=132
-            }
-            "minecraft:stone_shovel" {
-                lvl=100
-                chance=2.0
-                enchanted=true
-                "max_damage"=132
-            }
-            "minecraft:stone_axe" {
-                lvl=100
-                chance=2.0
-                enchanted=true
-                "max_damage"=132
-            }
-            "minecraft:stone_hoe" {
-                lvl=100
-                chance=2.0
-                enchanted=true
-                "max_damage"=132
-            }
-            "minecraft:ghast_tear" {
-                lvl=120
-                chance=2.0
-                "max_amount"=3
-            }
-            "minecraft:bow" {
-                lvl=150
-                chance=2.0
-                enchanted=true
-                "max_damage"=385
-            }
-            "minecraft:golden_helmet" {
-                lvl=200
-                chance=1.5
-                enchanted=true
-                "max_damage"=78
-            }
-            "minecraft:golden_chestplate" {
-                lvl=200
-                chance=1.5
-                enchanted=true
-                "max_damage"=113
-            }
-            "minecraft:golden_leggings" {
-                lvl=200
-                chance=1.5
-                enchanted=true
-                "max_damage"=106
-            }
-            "minecraft:golden_boots" {
-                lvl=200
-                chance=1.5
-                enchanted=true
-                "max_damage"=92
-            }
-            "minecraft:golden_sword" {
-                lvl=200
-                chance=1.5
-                enchanted=true
-                "max_damage"=33
-            }
-            "minecraft:golden_pickaxe" {
-                lvl=200
-                chance=1.5
-                enchanted=true
-                "max_damage"=33
-            }
-            "minecraft:golden_shovel" {
-                lvl=200
-                chance=1.5
-                enchanted=true
-                "max_damage"=33
-            }
-            "minecraft:golden_axe" {
-                lvl=200
-                chance=1.5
-                enchanted=true
-                "max_damage"=33
-            }
-            "minecraft:golden_hoe" {
-                lvl=200
-                chance=1.5
-                enchanted=true
-                "max_damage"=33
-            }
-            "minecraft:nether_star" {
-                lvl=200
-                chance=1.0
-            }
-            "minecraft:dragon_egg" {
-                lvl=300
-                chance=0.75
-            }
-            "minecraft:iron_helmet" {
-                lvl=300
-                chance=1.0
-                enchanted=true
-                "max_damage"=166
-            }
-            "minecraft:iron_chestplate" {
-                lvl=300
-                chance=1.0
-                enchanted=true
-                "max_damage"=241
-            }
-            "minecraft:iron_leggings" {
-                lvl=300
-                chance=1.0
-                enchanted=true
-                "max_damage"=226
-            }
-            "minecraft:iron_boots" {
-                lvl=300
-                chance=1.0
-                enchanted=true
-                "max_damage"=196
-            }
-            "minecraft:iron_sword" {
-                lvl=300
-                chance=1.0
-                enchanted=true
-                "max_damage"=251
-            }
-            "minecraft:iron_pickaxe" {
-                lvl=300
-                chance=1.0
-                enchanted=true
-                "max_damage"=251
-            }
-            "minecraft:iron_shovel" {
-                lvl=300
-                chance=1.0
-                enchanted=true
-                "max_damage"=251
-            }
-            "minecraft:iron_axe" {
-                lvl=300
-                chance=1.0
-                enchanted=true
-                "max_damage"=251
-            }
-            "minecraft:iron_hoe" {
-                lvl=300
-                chance=1.0
-                enchanted=true
-                "max_damage"=251
-            }
-            "minecraft:diamond_helmet" {
-                lvl=400
-                chance=0.5
-                enchanted=true
-                "max_damage"=364
-            }
-            "minecraft:diamond_chestplate" {
-                lvl=400
-                chance=0.5
-                enchanted=true
-                "max_damage"=529
-            }
-            "minecraft:diamond_leggings" {
-                lvl=400
-                chance=0.5
-                enchanted=true
-                "max_damage"=496
-            }
-            "minecraft:diamond_boots" {
-                lvl=400
-                chance=0.5
-                enchanted=true
-                "max_damage"=430
-            }
-            "minecraft:diamond_sword" {
-                lvl=400
-                chance=0.5
-                enchanted=true
-                "max_damage"=1562
-            }
-            "minecraft:diamond_pickaxe" {
-                lvl=400
-                chance=0.5
-                enchanted=true
-                "max_damage"=1562
-            }
-            "minecraft:diamond_shovel" {
-                lvl=400
-                chance=0.5
-                enchanted=true
-                "max_damage"=1562
-            }
-            "minecraft:diamond_axe" {
-                lvl=400
-                chance=0.5
-                enchanted=true
-                "max_damage"=1562
-            }
-            "minecraft:diamond_hoe" {
-                lvl=400
-                chance=0.5
-                enchanted=true
-                "max_damage"=1562
-            }
-        }
-    }
-}

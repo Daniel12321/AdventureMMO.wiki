@@ -1,8 +1,9 @@
 ## Here you can find into about all the different abilities.
 The starting value, increment per level and value cap for any ability can be changed in the [[Config - Abilities Section|Default-Configs#configconf]].  
+Any blocks and tools can be added to certain skills in the [[ItemData Config|Default-Configs#itemdataconf]].  
 ___
 
-## Active Abilities  
+## Active Abilities:  
 These abilities can be activated by sneaking and right-clicking with the right tool in your hand.  
 The duration of the ability goes up a bit with every of the skill that it belongs to level.  
 
@@ -17,14 +18,14 @@ During this time, the pickaxe will not take any durability damage.
 This ability belongs to the [[Woodcutting|Skills#woodcutting]] skill.  
 It allowes you to cut every tree down by only breaking one block of it, for a small amount of time.  
 
-### Giga Drill  
+### Giga Drill:  
 This ability belongs to the [[Excavation|Skills#excavation]] skill.  
 It allowes you to get an additional efficiency 5 on the shovel that you are currently holding, for a small amount of time.  
 If you already have efficiency 5 on your shovel, you will get efficiency 10, of if you have efficiency 2, you will get efficiency 7, etc...  
 After the ability expired, your shovel will turn back to normal.  
 During this time, the shovel will not take any durability damage.  
 
-### Green Thumbs  
+### Green Thumbs:  
 This ability belongs to the [[Farming|Skills#farming]] skill.  
 It allowes you to get more crops when harvesting them, for a small amount of time.  
 
